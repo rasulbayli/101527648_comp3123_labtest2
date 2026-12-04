@@ -50,15 +50,21 @@ After Gradle finishes syncing in Android Studio, choose an emulator and press Ru
 
 ## Screenshots
 
-Add a screenshot of the app here before publishing the repository. Include the app screenshot and Postman response screenshots for both API endpoints in the single submission screenshots document.
+The screenshots below show the app running in the Android emulator with Toronto weather and after searching for Vancouver.
+
+### Toronto weather
+
+![Weather App showing Toronto weather and the five-day forecast](screenshots/weather_toronto.png)
+
+### Search results for Vancouver
+
+![Weather App showing Vancouver weather and the five-day forecast](screenshots/weather_vancouver.png)
+
+Postman screenshots of the geocoding and forecast API responses are included in the submission screenshots document.
 
 ## GitHub and hosting
 
-Repository: _Add your GitHub repository URL here._  
-Hosted app: _Add your deployed app URL here._
+Repository: https://github.com/rasulbayli/101527648_comp3123_labtest2  
+Hosted app: https://101527648-comp3123-labtest2.vercel.app
 
-For Vercel, import the repository, use `npm run build` as the build command, and `dist` as the output directory.
-
-## Academic integrity
-
-AI assistance was used to prepare parts of this project. Review the code and follow the course instructions for disclosing and explaining any assistance before submitting.
+Vercel builds the project with `npm run build` and serves the `dist` output folder.

@@ -1,0 +1,6 @@
+{
+  "appId": "ca.comp3123.weather",
+  "appName": "Weather App",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}

@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f7fb;
+  color: #24344d;
+  font-family: Arial, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(760px, calc(100% - 32px));
+  margin: 32px auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 0 0 12px;
+}
+
+.units button {
+  margin-left: 6px;
+  padding: 7px 11px;
+  border: 1px solid #cdd7e2;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.units button.selected {
+  border-color: #3075b7;
+  background: #3075b7;
+  color: white;
+}
+
+.intro {
+  margin: 9px 0 20px;
+  color: #64748b;
+}
+
+.search {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #cdd7e2;
+  border-radius: 7px;
+  background: white;
+}
+
+.search button {
+  padding: 0 18px;
+  border: 0;
+  border-radius: 7px;
+  background: #3075b7;
+  color: white;
+  cursor: pointer;
+}
+
+.current-weather,
+.forecast {
+  margin-bottom: 16px;
+  padding: 22px;
+  border: 1px solid #e0e8ef;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 3px 12px #24344d0b;
+}
+
+.current-weather {
+  text-align: center;
+}
+
+.current-weather h2 {
+  font-size: 23px;
+}
+
+.weather-icon {
+  display: inline-block;
+  font-size: 34px;
+}
+
+.temperature {
+  margin: 6px 0;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.condition {
+  margin: 0 0 7px;
+  color: #526780;
+  font-size: 18px;
+}
+
+.details {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 14px;
+  color: #526780;
+}
+
+.details p {
+  margin: 0;
+}
+
+.forecast h2 {
+  font-size: 20px;
+}
+
+.forecast-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.forecast-day {
+  padding: 12px 6px;
+  border-radius: 8px;
+  background: #f4f8fb;
+  text-align: center;
+}
+
+.forecast-day h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.forecast-day .weather-icon {
+  font-size: 25px;
+}
+
+.forecast-day p {
+  margin: 6px 0 0;
+  font-size: 12px;
+}
+
+.error {
+  padding: 10px;
+  border-radius: 6px;
+  background: #fff0ef;
+  color: #a33c36;
+}
+
+.message,
+footer {
+  color: #64748b;
+  text-align: center;
+}
+
+footer {
+  padding: 8px;
+  font-size: 13px;
+}
+
+@media (max-width: 560px) {
+  .app {
+    margin: 20px auto;
+    padding-top: max(28px, env(safe-area-inset-top));
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .current-weather,
+  .forecast {
+    padding: 17px 12px;
+  }
+
+  .forecast-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .details {
+    gap: 15px;
+    font-size: 14px;
+  }
+}
